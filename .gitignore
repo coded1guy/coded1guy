@@ -1,2 +1,7 @@
 # editor settings
 .vscode/
+
+# banner build
+assets/banner/.fonts/
+.venv/
+__pycache__/

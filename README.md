@@ -1,58 +1,34 @@
-<!--
-**coded1guy/coded1guy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Emmanuel Olubiyi, backend engineer. I make money move reliably: banks, payment rails, KYC and AML, regulators." src="assets/banner-light.svg">
+</picture>
 
-Here are some ideas to get you started:
+### Hi, I'm Emmanuel
 
-Hi there 👋🏾
-I am a Software engineer, you can call me lordemmo, nice to meet you 😄
+I'm a backend engineer in Lagos with 6+ years in software, most recently building payment, banking, identity and compliance systems for regulated fintech. I've integrated and maintain a long list of banking, bills, card, credit bureau, KYC and AML providers, and I like making the messy parts of money movement boring and dependable.
 
-- 🔭 I used to write PHP and C
-- 🔭 I currently write JavaScript, TypeScript, Python
-- 🌱 I’m currently learning rust, cairo and GO
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I've shipped**
 
+*Payments and banking*
+- Integrated the Globus Bank API solo; it has processed **hundreds of millions of naira** across tens of thousands of transactions
+- Integrated Wema and VFD with a recovery pipeline that re-pushes or reverses failed transactions, running at **100% service reliability on our side** (provider outages excluded)
+- Cut the accounts team's reconciliation export from **up to 2 hours to about 3 seconds** with targeted indexes, so they run it themselves
+- Designed a referral microservice that has brought in **3,000+ new users** with no technical failures
+- Moved a legacy core service from sync to async across account creation, bills and payouts with **zero deployment issues**
 
+*GovTech*
+- Co-built Gateway Shield with the Ogun State Police Command: **100% uptime over 6+ months**, 1,600+ users and 500+ cases across all 20 LGAs, launched by the Inspector-General of Police and covered by 17+ national outlets
 
-Hi there 👋🏾
-I am a Software engineer, you can call me lordemmo, nice to meet you 😄
+*Before fintech*
+- Led an FMCG e-commerce build with a 3-person team and cut hosting costs by **60%**
+- Helped build the Wix website (with custom Velo code) for [New Frontiers Learning](https://newfrontierslearning.com), a CFA tuition centre in Lagos, and managed its Moodle LMS, course content and live support for CFA classes
+- Built frontend applications at several workplaces, including the first Transmit web app for **100+ radio stations** and a recruitment platform's frontend, and I've been a frontend engineer for APIConf Lagos and DevFest Lagos, so I know how the APIs I build get used on the other side
+- Taught web development to **100+ beginners** at Engineering Career Expo and GDSC Unilag
 
-- 🔭 I used to write PHP and C
-- 🔭 I currently write JavaScript, TypeScript, Python
-- 🌱 I’m currently learning solidity, rust, cairo and GO
+**Right now:** technical owner of an investment crowdfunding platform built to SEC rules, and migrating our .NET services to .NET 10.<br>
+**Learning:** .NET internals, distributed systems, and getting sharper at algorithms.<br>
+**Stack:** C# / .NET · TypeScript / Node.js (Fastify, NestJS) · PostgreSQL · SQL Server · Redis · NATS · AWS
 
-- 💬 Ask me about frontend engineering, backend engineering, cloud engineering and web3
-- 📫 How to reach me: shoot me a mail at grggmmnl@gmail.com or any of my links in my bio
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I love people, but love code more
+I write about what I build at [lordemmo.me](https://lordemmo.me), and I'm open to fintech backend roles and integration projects.
 
-<br />
-<br />
-
-## 💻 GitHub Stats
-<p align="center">
-  <a href="#"><img alt="Coded1guy's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=coded1guy&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=151515&title_color=f2f2f2&icon_color=79fe96" height="192px" width="430px"></a>
-  <a href="#"><img alt="Coded1guy's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coded1guy&langs_count=8&count_private=true&layout=compact&theme=dark&hide_border=true&hide=Jupyter%20notebook,less&bg_color=151515&title_color=f2f2f2&icon_color=79fe96" height="192px" width="360px"></a><br>
-<!--   <b>Note:</b> <i>Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.</i> -->
-</p>
-
-<details>	
-  <summary><b> Github Streaks 🔥</b></summary><br>
-  <p align="center">
-  <a href="#"><img width="500px" src="https://github-readme-streak-stats.herokuapp.com/?user=coded1guy&hide_border=true&theme=dark"></a></p>
-</details>
-<details>
-  <summary><b> Profile Views 👁️</b></summary>
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=coded1guy&label=PROFILE+VIEWS&style=for-the-badge&color=brightgreen">
-</details>
-
-## 🏆 My Trophies <br > 
-  
-  ![trophy](https://github-profile-trophy.vercel.app/?username=coded1guy&theme=juicyfresh&no-frame=true&row=1&&margin-w=20&no-bg=true)
-  <br ><br >
+[lordemmo.me](https://lordemmo.me) · [LinkedIn](https://linkedin.com/in/emmanuel-olubiyi) · [emmanuel.olubiyi001@gmail.com](mailto:emmanuel.olubiyi001@gmail.com)
